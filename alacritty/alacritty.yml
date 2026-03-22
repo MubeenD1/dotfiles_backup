@@ -1,0 +1,77 @@
+window:
+  opacity: 0.55
+
+font:
+  size: 8
+  normal:
+    family: "DejaVu Sans Mono"
+    style: Regular
+
+colors:
+  primary:
+    background: '#000000'  # black background
+    foreground: '#cecece'  # white text
+    dim_foreground: '#c4c4c4'
+    bright_foreground: '#ffffff'
+
+  cursor:
+    text: '#000000'       # black
+    cursor: '#e31c2d'     # bold red
+
+  vi_mode_cursor:
+    text: '#000000'       # black
+    cursor: '#ff8500'     # bold orange
+
+  search:
+    matches:
+      foreground: '#000000'     # black
+      background: '#999999'     # strong grey
+    focused_match:
+      foreground: '#000000'     # black
+      background: '#e31c2d'     # bold red
+
+  footer_bar:
+    foreground: '#ffffff'       # white
+    background: '#4a4a4a'       # medium grey
+
+  hints:
+    start:
+      foreground: '#000000'     # black
+      background: '#ff8500'     # bold orange
+    end:
+      foreground: '#ffffff'     # white
+      background: '#4a4a4a'     # medium grey
+
+  selection:
+    text: '#000000'             # black
+    background: '#c4c4c4'       # medium grey
+
+  normal:
+    black:   '#4a4a4a'  # medium grey
+    red:     '#e31c2d'  # bold red
+    green:   '#999999'  # strong grey
+    yellow:  '#ff8500'  # bold orange
+    blue:    '#7E979E'  # steel grey-blue
+    magenta: '#b85450'  # deep red-brown
+    cyan:    '#a3adb8'  # slate grey
+    white:   '#ffffff'  # pure white
+
+  bright:
+    black:   '#666666'  # lighter grey
+    red:     '#ff4757'  # brighter bold red
+    green:   '#bbbbbb'  # brighter grey
+    yellow:  '#ffa726'  # brighter orange
+    blue:    '#8090a0'  # lighter steel blue
+    magenta: '#d63384'  # brighter red-magenta
+    cyan:    '#90a0b0'  # lighter slate
+    white:   '#ffffff'  # pure white
+
+  dim:
+    black:   '#4a4a4a'  # medium grey
+    red:     '#b85450'  # deep red-brown
+    green:   '#999999'  # strong grey
+    yellow:  '#ff8500'  # bold orange
+    blue:    '#7E979E'  # steel grey-blue
+    magenta: '#b85450'  # deep red-brown
+    cyan:    '#a3adb8'  # slate grey
+    white:   '#c4c4c4'  # medium grey

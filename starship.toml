@@ -1,0 +1,40 @@
+format = "$username$hostname$directory$git_branch$git_status$cmd_duration$python$line_break$character"
+
+[username]
+show_always = true
+style_user = "bold red"
+style_root = "bold bright-red"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold cyan"
+format = "[@$hostname]($style) "
+
+[directory]
+style = "bold yellow"
+truncation_length = 2
+truncate_to_repo = true
+format = "[$path]($style) "
+
+[git_branch]
+style = "bold blue"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "bold magenta"
+format = "[$all_status$ahead_behind]($style)"
+
+[cmd_duration]
+min_time = 2000
+style = "bold bright-black"
+format = "[took $duration]($style) "
+
+[character]
+success_symbol = "[❯](bold red)"
+error_symbol = "[✗](bold bright-red)"
+
+[python]
+symbol = ""
+format = "[($virtualenv )]($style)"
+style = "bright-black" # This makes it a subtle grey so it doesn't clutter the look
