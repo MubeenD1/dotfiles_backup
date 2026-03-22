@@ -162,11 +162,6 @@ export GDK_BACKEND=x11
 
 export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/openmpi/lib:$LD_LIBRARY_PATH
 
-alias fossil='ssh -p 2220 mubeen@41.71.58.218'
-alias send='function _send(){ curl -s -X POST --data-urlencode "$1" http://41.71.58.218:8080; }; _send'
-alias fetch='curl -s http://41.71.58.218:8080 | xclip -selection clipboard && echo -e "Copied to clipboard!"'
-
-
 eval "$(starship init bash)"
 
 export PATH="$HOME/paraview/ParaView-5.12.0-MPI-Linux-Python3.10-x86_64/bin:$PATH"
